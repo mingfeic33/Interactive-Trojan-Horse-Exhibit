@@ -1,0 +1,29 @@
+{
+  "introduction": "NEIGHHH! Welcome, traveler! Choose a USC tradition to explore. Say USC, Trojan, Fight On, or Cardinal and Gold. Or, if you want to learn our fight song, say Fight Song!",
+  "retry": "I did not quite catch that. Please say USC, Trojan, Fight On, Cardinal and Gold, or Fight Song.",
+  "fallback": "Let us take a gallop through USC history!",
+  "closing": "Thanks for visiting, Trojan. Fight On!",
+  "stories": {
+    "usc": {
+      "title": "NEIGHHH! You chose USC. Let's take a gallop through our history!",
+      "body": "Did you know that USC opened its doors in 1880 with just 53 students and 10 teachers? Before we had thousands of Trojans, we were just a small school. Today, USC is home to students from all around the world, incredible discoveries, and a Trojan Family that stretches across the globe! THAT'S what I call Trojan spirit!"
+    },
+    "trojan": {
+      "title": "NEIGHHH! You chose Trojan!",
+      "body": "Did you know an engineer who helped bring Star Wars robots to life was a Trojan? Grant Imahara graduated from USC Viterbi with a degree in electrical engineering. He worked on movie effects, helped maintain R2-D2, and became a host of MythBusters. He even built an animatronic Baby Yoda to visit children's hospitals!"
+    },
+    "fight_on": {
+      "title": "NEIGHHH! You chose Fight On! Now THAT'S the Trojan spirit!",
+      "body": "Did you know that when Trojans raise two fingers in a V, they're showing the famous Fight On sign? The V stands for victory. It's one of our most recognizable traditions! Whether you're cheering at the Coliseum or walking across campus, come on, Trojan, I know you want to do it: raise those fingers... FIGHT ON!"
+    },
+    "cardinal_gold": {
+      "title": "NEIGHHH! You chose Cardinal and Gold, my two favorite colors. What gave it away?",
+      "body": "Did you know USC's colors weren't always cardinal and gold? When USC first opened in 1880, our school colors were actually blue and white! We did it first, Bruins. It wasn't until 1895 that USC adopted the iconic cardinal and gold!"
+    },
+    "fight_song": {
+      "title": "NEIGHHH! You chose the Fight Song! This USC tradition brings Trojans together and gets everyone cheering for our university. Sing along, Trojan!",
+      "audio_file": "fight_song.m4a",
+      "body": "Fight On for ol' S. C.! Our men Fight On to victory. Our Alma Mater dear looks up to you. Fight On and win for ol' S. C.! Fight On to victory. Fight On!"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Arduino
+*.elf
+*.hex
+*.bin
+*.map
+build/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Local audio and temporary media
+software/laptop/fight_song.m4a
+*.aiff
+*.wav
+*.tmp
+
+# Fusion/3D-print backup and slicing files
+*.f3d~
+*.gcode

@@ -11,11 +11,9 @@ two-level 3D-printed display stand.
 
 ## Final Demo
 
-[![Watch the Interactive Trojan Horse demonstration](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/Y-S3-Umf1yY 
-<img width="263" height="36" alt="image" src="https://github.com/user-attachments/assets/07d30ada-3e8d-491c-ba35-e8b803b98b62" />
-)
+[![Watch the 28-second project demo](https://img.youtube.com/vi/Y-S3-Umf1yY/hqdefault.jpg)](https://youtu.be/Y-S3-Umf1yY)
 
-> [Watch the 28-second project demo](docs/media/trojan-horse-demo.mp4)
+[Watch the 28-second project demo](https://youtu.be/Y-S3-Umf1yY)
 
 ## Design concept
 
